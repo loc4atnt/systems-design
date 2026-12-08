@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vague-feed-and-chat-no-numbers
+expected_outcome: |
+  Notices that no load figures were given, states a modest assumed scale (or asks), and recommends a single application with one primary database sized to that assumption, with the feed as a read-time query and chat inside the main app. Large-scale components appear only as later steps tied to measurable triggers.

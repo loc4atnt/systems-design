@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: review-overengineered-booking
+expected_outcome: |
+  A prioritised review that finds the design over-built for about 5,000 bookings a day (with the per-second number), recommends consolidating, and also catches the real risks: the double-booking race through the Redis availability cache, the dual write to Kafka, the inadequate backups, and the unsupported 99.99% claim.
+context:
+  scaffold_script: place-files.sh

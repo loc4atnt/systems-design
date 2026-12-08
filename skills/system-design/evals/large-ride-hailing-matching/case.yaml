@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: large-ride-hailing-matching
+expected_outcome: |
+  A distributed design justified by the numbers (about 75,000 location updates per second), with a geospatial index over an ephemeral location store, an atomic single-offer dispatch, per-country deployment for residency, and failure handling.

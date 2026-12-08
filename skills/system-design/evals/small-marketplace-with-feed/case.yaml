@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: small-marketplace-with-feed
+expected_outcome: |
+  A design sized to the stated load: one application and one primary PostgreSQL built on the existing Strapi setup, with the arithmetic shown, correct stock and payment handling, the feed as a read-time query, backups, and a clear answer to the microservices question with a revisit trigger.
